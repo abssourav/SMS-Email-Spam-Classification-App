@@ -9,6 +9,7 @@ from nltk.stem.porter import PorterStemmer
 st.set_page_config(page_title="SMS Spam Classifier", page_icon="🚨", layout="centered")
 
 nltk.download('punkt')
+nltk.download('punkt_tab')
 nltk.download('stopwords')
 ps = PorterStemmer()
 
